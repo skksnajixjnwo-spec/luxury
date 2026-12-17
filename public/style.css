@@ -828,3 +828,36 @@ input:focus,textarea:focus,select:focus{border-color:#b89a60;box-shadow:0 0 0 2p
 .member-points-summary .points-minus{color:#d58d82;font-weight:700;margin-left:5px}
 .member-points-summary>b{display:inline-block;margin-left:7px;color:#d0b77f}
 .member-points-summary small{font-size:10px;color:#aaa69a}
+
+
+
+/* ONNIGHTT · warm charcoal & champagne palette */
+:root{--bg:#121210;--panel:#1d1c19;--panel2:#25231f;--line:#403a30;--blue:#b89b68;--cyan:#d7bd8d;--green:#8fa88d;--text:#eee9df;--muted:#aaa397;--red:#c77e78;--gold:#d7bd8d}
+body{background:radial-gradient(ellipse at 50% -22%,#302b22 0,#191815 48%,#11110f 100%);color:var(--text)}
+a,.back{color:#d7bd8d}
+header{background:#171613f2;border-bottom-color:#39342b}
+.brand span,.hero h1 span{color:#d7bd8d;text-shadow:none}
+.eyebrow,.city-extra h2,.admin-section-title{color:#d7bd8d}
+.panel,.card,.formbox,.account-section,.password-panel,.admin-password-panel{background:linear-gradient(145deg,#25231f,#1a1916);border-color:#403a30;box-shadow:0 10px 28px #0004}
+.hero,.auth-brand,.account-hero,.admin-welcome{background:linear-gradient(120deg,#302a20,#211f1a 58%,#191815);border-color:#554936;box-shadow:0 10px 28px #0004}
+.btn,button:not(.secondary):not(.danger){background:linear-gradient(110deg,#c3a675,#ddc99f);color:#211d16}
+.btn.secondary,button.secondary,.choice{background:#292721;border-color:#514838;color:#e8e0d2}
+input,textarea,select,.stat,.item,.city-chip,.admin-link,.account-section-body{background:#191815;border-color:#403a30;color:#eee9df}
+input:focus,textarea:focus,select:focus{border-color:#c7aa78;box-shadow:0 0 0 3px #c7aa781c}
+.stat b,.account-balance b,.invite-result strong,.invite-row-main>b{color:#dfc99e;text-shadow:none}
+.pill,.support-contact-link{color:#d7bd8d;border-color:#67583d;background:#26231d}
+.bottom-nav{background:#171613f5;border-top-color:#403a30}
+.bottom-nav a.active{color:#d7bd8d;text-shadow:none}
+.admin-welcome p,.muted,small,.hint{color:#aaa397}
+.admin-crown,.account-avatar,.password-icon,.admin-link span,.account-section summary>span{background:#302a20;border-color:#66563c;color:#dec697;box-shadow:none}
+.admin-link:hover,.account-section[open]{border-color:#9b8054;box-shadow:0 0 16px #c4a87512}
+.admin-stats-grid .stat{background:linear-gradient(145deg,#28251f,#1b1a17)}
+.stat-net-points{border-color:#766343;background:linear-gradient(145deg,#302a20,#211f1a)}
+.stat-net-points b{color:#e2c99a}
+.member-points-summary{color:#e8e0d2}
+.points-plus{color:#a8c39d}.points-minus{color:#d18c83}
+.toast{background:#302a20;border-color:#766343;color:#f2eadb}
+.choice.active{box-shadow:0 0 0 2px #c7aa78;background:#383124}
+.city-region-btn{background:#29251e;border-color:#5a4b34;color:#e4d3b2}
+.city-region-btn.active{background:#51432d;border-color:#c7aa78;color:#fff;box-shadow:none}
+@media(max-width:650px){.admin-stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.admin-stats-grid .stat-net-points{grid-column:1/-1}}
