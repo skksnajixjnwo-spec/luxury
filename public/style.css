@@ -903,3 +903,129 @@ input:focus,textarea:focus,select:focus{border-color:#7299bb;box-shadow:0 0 0 2p
 .admin-link{background:#18232e;border-color:#304356}
 .admin-link span{background:#243648}
 @media(max-width:650px){.admin-stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.admin-stats-grid .stat-net-points{grid-column:auto}}
+
+
+/* ONNIGHTT · Midnight depth refresh — blue-black / charcoal / graphite only */
+:root{
+  color-scheme:dark;
+  --bg:#080e16;--panel:#121c29;--panel2:#192637;--line:#2a3c50;
+  --blue:#477da9;--cyan:#91b8da;--green:#8eabc4;--red:#9aafc4;
+  --text:#e8eef5;--muted:#91a1b2;--gold:#91b8da;
+}
+html{background:#080e16}
+body{
+  background:
+    radial-gradient(ellipse at 12% 0%,rgba(45,86,122,.24),transparent 38%),
+    radial-gradient(ellipse at 88% 18%,rgba(29,58,84,.2),transparent 34%),
+    linear-gradient(155deg,#080e16 0%,#0d1723 48%,#080e16 100%);
+  background-attachment:fixed;color:#e8eef5;
+}
+header,.bottom-nav{
+  background:rgba(10,17,27,.88);border-color:#26394d;
+  box-shadow:0 8px 28px rgba(0,0,0,.28);backdrop-filter:blur(18px);
+}
+.panel,.card,.formbox,.account-section,.password-panel,.admin-password-panel,
+.admin-member-card,.cinema-card{
+  background:linear-gradient(145deg,rgba(27,42,59,.97),rgba(16,26,39,.98));
+  border:1px solid rgba(92,125,157,.25);
+  box-shadow:0 18px 42px rgba(0,0,0,.34),inset 0 1px 0 rgba(220,237,255,.045);
+  border-radius:17px;
+}
+.hero,.auth-brand,.account-hero,.admin-welcome,.invite-create-card{
+  background:
+    radial-gradient(ellipse at 80% 0%,rgba(80,126,166,.22),transparent 48%),
+    linear-gradient(135deg,#1b2c3e 0%,#142131 58%,#101a27 100%);
+  border:1px solid rgba(112,149,183,.28);
+  box-shadow:0 22px 50px rgba(0,0,0,.34),inset 0 1px 0 rgba(220,237,255,.06);
+}
+.btn,button:not(.secondary):not(.danger){
+  background:linear-gradient(135deg,#477da9,#315d83 58%,#294d6d);
+  color:#f4f8fc;border:1px solid rgba(151,190,224,.24);
+  box-shadow:0 8px 20px rgba(25,65,100,.28),inset 0 1px 0 rgba(255,255,255,.13);
+  transition:transform .2s ease,filter .2s ease,box-shadow .2s ease;
+}
+.btn:hover,button:not(.secondary):not(.danger):hover{
+  filter:brightness(1.12);transform:translateY(-2px);
+  box-shadow:0 13px 26px rgba(25,65,100,.36),inset 0 1px 0 rgba(255,255,255,.15);
+}
+.btn.secondary,button.secondary,.choice{
+  background:linear-gradient(145deg,#202f40,#172433);
+  border:1px solid #3a526a;color:#dce7f1;
+}
+input,textarea,select,.stat,.item,.city-chip,.admin-link,.account-section-body{
+  background:linear-gradient(145deg,#111d2a,#0e1824);
+  border-color:#30465c;color:#e8eef5;
+}
+input:focus,textarea:focus,select:focus{
+  border-color:#78a5cc;box-shadow:0 0 0 3px rgba(103,153,197,.18);
+}
+.stat,.item{
+  border-radius:14px;box-shadow:0 10px 24px rgba(0,0,0,.22),inset 0 1px rgba(220,237,255,.035);
+}
+.stat b,.account-balance b,.invite-result strong,.invite-row-main>b,
+.admin-stats-grid .stat b,.admin-stats-grid .stat-net-points b{
+  color:#a9c9e5;text-shadow:0 0 22px rgba(100,155,198,.15);
+}
+a,.back,.eyebrow,.city-extra h2,.admin-section-title,
+.brand span,.hero h1 span,.bottom-nav a.active{color:#a4c6e2}
+.pill,.support-contact-link{
+  color:#b3cee5;border-color:#45627d;background:#1b2c3d;
+}
+.admin-crown,.account-avatar,.password-icon,.admin-link span,
+.account-section summary>span{
+  background:linear-gradient(145deg,#2b435a,#1c3044);
+  border:1px solid #4a6985;color:#c0d8ed;
+  box-shadow:0 8px 20px rgba(0,0,0,.22);
+}
+.admin-link{border:1px solid #344b62;box-shadow:0 10px 24px rgba(0,0,0,.22)}
+.admin-link:hover,.account-section[open]{
+  border-color:#7399bb;box-shadow:0 14px 30px rgba(0,0,0,.3),0 0 0 1px rgba(115,153,187,.12);
+}
+.admin-stats-grid .stat,.admin-stats-grid .stat-net-points{
+  background:linear-gradient(145deg,#1b2b3c,#121e2b);
+  border:1px solid #344b61;border-radius:14px;
+  box-shadow:0 12px 28px rgba(0,0,0,.24),inset 0 1px rgba(220,237,255,.045);
+}
+.admin-stats-grid .stat small,.admin-welcome p,.muted,small,.hint{color:#9babbc}
+.member-points-summary,.member-points-summary strong{color:#d5e0ea}
+.member-points-summary .points-plus,.member-points-summary .points-minus{color:#a9c8e2}
+.member-points-summary>b{color:#b1cde5}
+.member-adjust-details,.member-adjust-details[open]{
+  background:linear-gradient(145deg,#111d2a,#0e1824);
+  border:1px solid #344b61;box-shadow:inset 0 1px rgba(220,237,255,.035);
+}
+.member-adjust-details summary,.member-adjust-details[open] summary{color:#a9c9e5}
+.member-adjust-form{border-color:#30465c}
+.toast{background:#1b2b3c;border-color:#4a6680;color:#e8eef5;box-shadow:0 14px 32px rgba(0,0,0,.35)}
+.choice.active,.city-region-btn.active{
+  background:linear-gradient(145deg,#2d4963,#20384f);
+  border-color:#7da4c7;color:#f1f6fb;box-shadow:0 0 0 1px rgba(125,164,199,.2);
+}
+.city-region-btn{background:#1a2939;border-color:#3b536a;color:#d4e1ed}
+.account-balance{background:linear-gradient(145deg,#101c29,#0c1621);border-color:#3b536a;box-shadow:inset 0 1px rgba(220,237,255,.04)}
+.account-section[open]{background:#192838;border-color:#6689aa}
+.cinema-tab{
+  background:linear-gradient(145deg,#1d3043,#111e2c);
+  border-color:#354d64;color:#dce8f2;
+  box-shadow:0 12px 26px rgba(0,0,0,.28),inset 0 1px rgba(220,237,255,.04);
+}
+.cinema-tab.is-active{
+  color:#eaf3fb;border-color:#759bbd;
+  background:linear-gradient(135deg,#315675,#1c3349);
+  box-shadow:0 14px 30px rgba(0,0,0,.34),0 0 0 1px rgba(117,155,189,.14);
+}
+.point-result-modal{background:linear-gradient(145deg,#192b3d,#0d1825);border-color:#496783;box-shadow:0 24px 70px #000c}
+.point-result-modal.is-credit,.point-result-modal.is-debit{border-color:#6689aa}
+.point-result-icon,.is-debit .point-result-icon{background:#233d55;color:#c4dced}
+.point-result-amount,.is-debit .point-result-amount{color:#c1d9ed}
+.point-result-note{background:#0c1723;color:#c5d5e4}
+.restore-panel{background:linear-gradient(145deg,#1b2b3b,#101b28);border-color:#465f77}
+.restore-panel .btn.danger{background:linear-gradient(135deg,#496d8c,#304e6b);color:#f2f7fb}
+.stat-alert{border-color:#587795!important;box-shadow:0 12px 30px rgba(39,74,105,.18)}
+::selection{background:#426b90;color:#fff}
+@media(hover:hover){
+  .panel,.card,.formbox,.admin-member-card,.cinema-card{transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+  .panel:hover,.card:hover,.admin-member-card:hover,.cinema-card:hover{
+    border-color:rgba(115,157,194,.42);box-shadow:0 22px 48px rgba(0,0,0,.4),inset 0 1px rgba(220,237,255,.055);
+  }
+}
